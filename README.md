@@ -14,7 +14,29 @@
 </p>
 
 PaperDuet Bridge是专门为PaperDuet开发的Zotero插件，可将Zotero文献库中的文献连接到PaperDuet进行翻译，同时可将已翻译好的文献直接保存到Zotero文献库中，便于文献的阅读与引用，为科研助力。
-    
+
+## 更新日志
+
+【2027.01.01】PaperDuet Bridge 1.9.1 已适配 Zotero 11.0.1。主要新增以下内容：
+- 重新设计了插件图标，看起来更美观。
+<p align="center">
+  <img src="docs/icon2.png" width="160" alt=""><br>
+  <sub>PaperDuet Bridge图标</sub>
+</p>
+
+<p align="center">
+  <img src="docs/plugin.png" width="660" alt=""><br>
+  <sub>新版插件界面</sub>
+</p>
+
+- 新增`取消挂载选中的PDF附件`选项，可以自由选择想取消挂载的译文PDF。
+<p align="center">
+  <img src="docs/paperduet_bridge_new_feature.png" width="660" alt=""><br>
+  <sub>取消挂载功能</sub>
+</p>
+
+- 更新了`挂载存储文件夹里的译文PDF`功能，即使取消挂载PDF，只要不删除PDF文件，便可重新挂载回来。
+
 ## PaperDuet是什么？
 
 **PaperDuet**是一款由[**KalenHwei**](https://github.com/KalenHwei)开发的能保留格式的轻量级论文镜像AI翻译器，集成了6款开源AI翻译模型，可以按需下载并在本地进行部署，文献的翻译过程都在本地进行，无须担心隐私泄露等问题。同时，该软件也提供了在线API接入功能，用户可按需选择。该翻译器无需注册，安装即用。

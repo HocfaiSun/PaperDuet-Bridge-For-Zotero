@@ -4,8 +4,8 @@
 
 <p align="center">
     <sub>
-        <a href="README.md">简体中文</a> &middot;
-        <b href="README.zh-traditional.md">繁体中文</b> 
+        <a href="README.md">簡體中文</a> &middot;
+        <b href="README.zh-traditional.md">繁體中文</b> 
     </sub>
 </p>
 
@@ -14,10 +14,32 @@
 </p>
 
 PaperDuet Bridge是專門為PaperDuet開發的Zotero插件，可將Zotero文獻庫中的文獻連接到PaperDuet進行翻譯，同時可將已翻譯好的文獻直接保存到Zotero文獻庫中，便於文獻的閱讀與引用，為科研助力。
-    
+
+## 更新日誌
+
+【2027.01.01】PaperDuet Bridge 1.9.1 已適配 Zotero 11.0.1。主要新增以下內容：
+- 重新設計了插件圖標，看起來更美觀。
+<p align="center">
+  <img src="docs/icon2.png" width="160" alt=""><br>
+  <sub>PaperDuet Bridge圖標</sub>
+</p>
+
+<p align="center">
+  <img src="docs/plugin.png" width="660" alt=""><br>
+  <sub>新版插件界面</sub>
+</p>
+
+- 新增`取消掛載選中的PDF附件`選項，可以自由選擇想取消掛載的譯文PDF。
+<p align="center">
+  <img src="docs/paperduet_bridge_new_feature.png" width="660" alt=""><br>
+  <sub>取消掛載功能</sub>
+</p>
+
+- 更新了`掛載存儲文件夾裡的譯文PDF`功能，即使取消掛載PDF，只要不刪除PDF文件，便可重新掛載回來。
+
 ## PaperDuet是什麼？
 
-**PaperDuet**是一款由[**KalenHwei**](https://github.com/KalenHwei)開發的能保留格式的輕量級論文鏡像AI翻譯器，集成了6款開源AI翻譯模型，可以按需下載並在本地進行部署，文獻的翻譯過程都在本地進行，無須擔心隱私洩露等問題。同時，該軟件也提供了在線API接入功能，用戶可按需選擇。該翻譯器無需註冊，安裝即用。
+**PaperDuet**是一款由[**KalenHwei**](https://github.com/KalenHwei)開發的能保留格式的輕量級論文鏡像AI翻譯器，整合了6款開源AI翻譯模型，可以按需下載並在本地進行部署，文獻的翻譯過程都在本地進行，無須擔心隱私洩露等問題。同時，該軟件也提供了在線API接入功能，用戶可按需選擇。該翻譯器無需註冊，安裝即用。
 
 訪問PaperDuet官網以獲取更多信息：[paperduet.com](https://paperduet.com)
 
@@ -119,4 +141,4 @@ PaperDuet Bridge是專門為PaperDuet開發的Zotero插件，通過這款插件�
 圖片演示論文來自**Hugh McColl**等人2026年11月04日發表在*Nature*期刊上的文章：[Tracing the spread of Celtic languages using ancient genomics](https://www.nature.com/articles/s41586-026-11198-9)。
 
 ## 版權
-PaperDuet Bridge爲免費插件，禁止用於商業用途！
+PaperDuet Bridge為免費插件，禁止用於商業用途！
